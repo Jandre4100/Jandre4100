@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 Who am I? 
 <p> My name is Jason Andreyev, and I am currently pursuing a degree in Computer Science. Alongside my college studies,
-I am actively developing my skills in web and software development, focusing on HTML, CSS, and JavaScript. </p>
+I am actively developing my skills in web and software enguneering, focusing on HTML, CSS, and JavaScript, C++, Python. </p>
 
--Im currently learning CSS,HTML, JAVASCRIPT
+-Im currently learning CSS,HTML, JAVASCRIPT, C++, PYTHON
 
 -I use VS Code for all my coding 
 
